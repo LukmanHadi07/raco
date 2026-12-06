@@ -44,7 +44,7 @@ if exist "%ProgramFiles%\Git\bin\bash.exe" (
 
 if not defined BASH_EXE (
     echo [Raco] bash.exe tidak ditemukan di Windows Anda.
-    echo Install Git for Windows (https://git-scm.com/download/win) atau aktifkan WSL.
+    echo Install Git for Windows: https://git-scm.com/download/win atau aktifkan WSL.
     exit /b 1
 )
 
